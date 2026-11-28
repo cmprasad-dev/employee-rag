@@ -4,6 +4,11 @@ def demo_function():
 
 def staging_function():
     print("This is a staging function from awsrag.")
+
+# It is updated by RAG Member 1
+def rag_member_function():
+    print("This is a function added by RAG Member 1.")
+    
 def main():
     print("Hello from awsrag!")
     demo_function()
