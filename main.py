@@ -3,7 +3,7 @@ def demo_function():
 
 
 def staging_function():
-    print("This is a staging function from awsrag.")
+    print("It is a staging function from awsrag.")
 
 # It is updated by RAG Member 1
 def rag_member_function():
